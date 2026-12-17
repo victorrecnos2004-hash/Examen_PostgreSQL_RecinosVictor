@@ -122,7 +122,7 @@ Para representar visualmente la estructura de la base de datos se utilizó DBeav
 El diagrama muestra las tablas, claves primarias, claves foráneas y relaciones existentes.
 ## Diagrama E-R
 ![Diagrama Entidad-Relación del Concesionario](dconcesionario_db - public.png)
-> **Nota:** La imagen debe guardarse en `diagramas/diagrama_ER.png` para visualizarse correctamente en GitHub.
+> **Nota:** La imagen debe guardarse en `concesionario_db - public.png` para visualizarse correctamente en GitHub.
 El modelo permite identificar las relaciones entre las diferentes entidades y comprender la organización general de la información.
 ---
 # 📚 NORMALIZACIÓN
@@ -162,9 +162,7 @@ Examen_PostgreSQL_RecinosVictor/
 │
 ├── 📚 04_documentacion.md
 │
-└── 📁 diagramas/
-    │
-    └── 🖼️ diagrama_ER.png
+└── 🖼️ concesionario_db - public.png
 ```
 ## Descripción de los archivos
 | Archivo | Contenido |
