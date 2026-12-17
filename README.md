@@ -145,7 +145,7 @@ Por ejemplo:
 Estas separaciones permiten evitar combinaciones innecesarias entre hechos independientes.
 La justificación de 4FN se basa en las dependencias identificadas en los requerimientos del concesionario.
 📘 **Documentación completa:**
-[Consultar el proceso de normalización](04_documentacion.md)
+[Consultar el proceso de normalización](04_documenttacion.md)
 ---
 # 📂 ESTRUCTURA DEL REPOSITORIO
 El proyecto está organizado de la siguiente manera:
