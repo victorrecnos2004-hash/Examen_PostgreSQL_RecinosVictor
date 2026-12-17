@@ -121,7 +121,7 @@ La restricción `UNIQUE` aplicada a `venta.id_vehiculo` evita registrar dos vent
 Para representar visualmente la estructura de la base de datos se utilizó DBeaver.
 El diagrama muestra las tablas, claves primarias, claves foráneas y relaciones existentes.
 ## Diagrama E-R
-![Diagrama Entidad-Relación del Concesionario](diagramas/diagrama_ER.png)
+![Diagrama Entidad-Relación del Concesionario](dconcesionario_db - public.png)
 > **Nota:** La imagen debe guardarse en `diagramas/diagrama_ER.png` para visualizarse correctamente en GitHub.
 El modelo permite identificar las relaciones entre las diferentes entidades y comprender la organización general de la información.
 ---
